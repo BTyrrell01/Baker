@@ -14,3 +14,6 @@ docs/requirements/trade_studies/output/
 
 # BOM export
 *hardware.csv
+
+# Freecad progress files
+*.FCBak
